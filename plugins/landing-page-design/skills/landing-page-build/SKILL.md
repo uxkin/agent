@@ -12,27 +12,20 @@ The plan says what the page must do; this is how to build it so it
 looks designed, loads fast and works on every screen. If there's no
 plan yet, make one first (the `landing-page-plan` skill, if available).
 
-It works on its own, with no account, token or server.
+It works on its own, with no account.
 
-## Connect UXKIN (optional)
+## UXKIN (optional)
 
-UXKIN (https://uxkin.com) has 15k+ design systems taken from real
-websites, each with a DESIGN.md, and real iOS app screens and
-complete user journeys. Connected, it lets you see how real products
-solve the same thing before you design. To connect it, the person:
-
-1. adds the MCP server `https://uxkin.com/mcp` (name: `uxkin`) in
-   this app's MCP settings, if it isn't there already,
-2. signs in with their UXKIN account when the app asks (searches need
-   a UXKIN plan),
-3. or follows the guide for their app: https://uxkin.com/ui-design-mcp
-
-Only set this up when the person asks for it; never add servers or
-accounts on your own.
+UXKIN has 15k+ design systems taken from real websites, each with a
+DESIGN.md, and real iOS app screens and complete user journeys. This
+plugin comes with the UXKIN connector. When its tools are available,
+use them to see how real products solve the same thing before you
+design; searches need a UXKIN plan. When they aren't, carry on
+without them, and never add servers or accounts on your own.
 
 ## 1. Start from a real design system
 
-- Use the project's tokens, DESIGN.md or theme if they exist.
+- Use the project's colors, DESIGN.md or theme if they exist.
 - Otherwise pick one: if the UXKIN tools are connected, call
   `find_ui_materials` for a real website design system whose feel fits
   and use its DESIGN.md as the starting point; say which one.
@@ -64,7 +57,7 @@ accounts on your own.
 - Optimized images in modern formats, lazy-loaded below the fold, the
   hero image prioritized; no layout shift as fonts and images load.
 - Fonts: at most two families, loaded with `font-display: swap`.
-- A page `title`, meta description, canonical URL, Open Graph and
+- A page `title`, meta description, canonical tag, Open Graph and
   social images, and a favicon.
 - Semantic landmarks (`header`, `main`, `footer`, `nav`), headings in
   order, visible focus styles and keyboard-reachable controls.
