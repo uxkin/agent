@@ -13,23 +13,16 @@ vague promise, three feature cards with emoji, invented testimonials
 and a footer. A page that works is planned around one visitor, one
 action and real proof, before any code is written.
 
-It works on its own, with no account, token or server.
+It works on its own, with no account.
 
-## Connect UXKIN (optional)
+## UXKIN (optional)
 
-UXKIN (https://uxkin.com) has 15k+ design systems taken from real
-websites, each with a DESIGN.md, and real iOS app screens and
-complete user journeys. Connected, it lets you see how real products
-solve the same thing before you design. To connect it, the person:
-
-1. adds the MCP server `https://uxkin.com/mcp` (name: `uxkin`) in
-   this app's MCP settings, if it isn't there already,
-2. signs in with their UXKIN account when the app asks (searches need
-   a UXKIN plan),
-3. or follows the guide for their app: https://uxkin.com/ui-design-mcp
-
-Only set this up when the person asks for it; never add servers or
-accounts on your own.
+UXKIN has 15k+ design systems taken from real websites, each with a
+DESIGN.md, and real iOS app screens and complete user journeys. This
+plugin comes with the UXKIN connector. When its tools are available,
+use them to see how real products solve the same thing before you
+design; searches need a UXKIN plan. When they aren't, carry on
+without them, and never add servers or accounts on your own.
 
 ## 1. Ask what the page is for
 
@@ -37,9 +30,9 @@ Get these from the person or the project (README, existing site,
 product). Ask for what's missing; never invent them:
 
 - **Who lands here** and from where (an ad, search, a launch post, an
-  app store link). Write one sentence about that visitor.
+  app store page). Write one sentence about that visitor.
 - **The one action**: sign up, start a trial, join a waitlist, book a
-  demo, download, buy. One primary action per page.
+  demo, get the app, buy. One primary action per page.
 - **What the product does**, in the visitor's words: the problem, the
   result, and what makes it different.
 - **Real proof** that exists: customer logos you may use, real quotes
