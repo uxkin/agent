@@ -2,14 +2,6 @@
 
 Plan, build and review landing pages that look like a real product, not a template: one clear visitor and action, real proof, fast and checked on desktop and phone. By [UXKIN](https://uxkin.com).
 
-## Install
-
-In Claude Code:
-
-```
-/plugin install landing-page-design --marketplace uxkin/agent
-```
-
 ## What's inside
 
 | | What it does |
@@ -30,7 +22,7 @@ The skills and commands run inside your agent and send nothing anywhere. When th
 
 ## Support
 
-Email support@uxkin.com or open an issue on [GitHub](https://github.com/uxkin/agent/issues).
+Open an issue on [GitHub](https://github.com/uxkin/agent/issues) or use the [contact page](https://uxkin.com/contact).
 
 ## License
 
