@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="assets/logo-400.png" alt="UXKIN" width="72" height="72">
-</p>
-
 <h1 align="center">UXKIN for Claude</h1>
 
 <p align="center">
