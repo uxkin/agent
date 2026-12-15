@@ -1,8 +1,8 @@
 {
   "name": "paywall-pricing-design",
   "displayName": "Paywall & Pricing Design",
-  "version": "1.0.0",
-  "description": "Design and build paywalls, upgrade screens and pricing pages that are clear and honest: the value first, real prices and renewal terms that match checkout, one obvious choice, Restore Purchases and close where needed, and every loading, error and already-subscribed state, checked on phone and desktop. Optional: the UXKIN MCP server for real app paywalls, trial flows and design systems from real websites.",
+  "version": "1.0.1",
+  "description": "Design and build paywalls, upgrade screens and pricing pages that are clear and honest: the value first, real prices and renewal terms that match checkout, one obvious choice, Restore Purchases and close where needed, and every loading, error and already-subscribed state, checked on phone and desktop. Optional: the UXKIN MCP server for real app paywalls, trial flows and design systems from real websites. UXKIN is a paid service: searching needs a UXKIN plan (Monthly or Lifetime). Without one, search results contain a short message from UXKIN with a link to choose a plan on uxkin.com.",
   "author": {
     "name": "UXKIN",
     "email": "support@uxkin.com",
