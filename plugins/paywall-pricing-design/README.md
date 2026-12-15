@@ -2,14 +2,6 @@
 
 Design and build paywalls, upgrade screens and pricing pages that are clear and honest: the value first, real prices and renewal terms that match checkout, one obvious choice, and every state handled, on phone and desktop. By [UXKIN](https://uxkin.com).
 
-## Install
-
-In Claude Code:
-
-```
-/plugin install paywall-pricing-design --marketplace uxkin/agent
-```
-
 ## What's inside
 
 | | What it does |
@@ -30,7 +22,7 @@ The skills and commands run inside your agent and send nothing anywhere. When th
 
 ## Support
 
-Email support@uxkin.com or open an issue on [GitHub](https://github.com/uxkin/agent/issues).
+Open an issue on [GitHub](https://github.com/uxkin/agent/issues) or use the [contact page](https://uxkin.com/contact).
 
 ## License
 

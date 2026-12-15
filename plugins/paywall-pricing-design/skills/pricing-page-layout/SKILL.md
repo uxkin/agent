@@ -13,24 +13,11 @@ on the middle one, a list of ticks nobody reads and prices that don't
 match checkout. A good pricing page answers "which plan is for me and
 what will I pay?" in seconds, and every number on it is real.
 
-It works on its own, with no account, token or server.
+It works on its own, with no account.
 
-## Connect UXKIN (optional)
+## UXKIN (optional)
 
-UXKIN (https://uxkin.com) has 15k+ design systems taken from real
-websites (many of them SaaS products, each with a DESIGN.md) and real
-iOS app screens and journeys, including plan pickers and checkouts.
-Connected, it lets you see how real products style and structure the
-same page. To connect it, the person:
-
-1. adds the MCP server `https://uxkin.com/mcp` (name: `uxkin`) in
-   this app's MCP settings, if it isn't there already,
-2. signs in with their UXKIN account when the app asks (searches need
-   a UXKIN plan),
-3. or follows the guide for their app: https://uxkin.com/ui-design-mcp
-
-Only set this up when the person asks for it; never add servers or
-accounts on your own.
+UXKIN has 15k+ design systems taken from real websites (many of them SaaS products, each with a DESIGN.md) and real iOS app screens and journeys, including plan pickers and checkouts. With it you can see how real products style and structure the same page. This plugin comes with the UXKIN connector. When its tools are available, use them; searches need a UXKIN plan. When they aren't, carry on without them, and never add servers or accounts on your own.
 
 ## 1. Gather the real offer
 
