@@ -1,11 +1,10 @@
 {
   "name": "design-system-builder",
   "displayName": "Design System Builder",
-  "version": "1.0.0",
-  "description": "Give any app or website a real design system: choose a direction from real websites, write it down as a DESIGN.md, turn it into tokens and base components in the project, and audit how consistently the product follows it. Optional: the UXKIN MCP server for 15k+ design systems taken from real websites, each with a DESIGN.md.",
+  "version": "1.0.1",
+  "description": "Give any app or website a real design system: choose a direction from real websites, write it down as a DESIGN.md, turn it into tokens and base components in the project, and audit how consistently the product follows it. Optional: the UXKIN MCP server for 15k+ design systems taken from real websites, each with a DESIGN.md. UXKIN is a paid service: searching needs a UXKIN plan (Monthly or Lifetime). Without one, search results contain a short message from UXKIN with a link to choose a plan on uxkin.com.",
   "author": {
     "name": "UXKIN",
-    "email": "support@uxkin.com",
     "url": "https://uxkin.com"
   },
   "homepage": "https://uxkin.com",

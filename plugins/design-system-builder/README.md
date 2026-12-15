@@ -2,14 +2,6 @@
 
 Choose a design system from real websites, write it as a DESIGN.md, turn it into tokens and components, and audit consistency. By [UXKIN](https://uxkin.com).
 
-## Install
-
-In Claude Code:
-
-```
-/plugin install design-system-builder --marketplace uxkin/agent
-```
-
 ## What's inside
 
 | | What it does |
@@ -30,7 +22,7 @@ The skills and commands run inside your agent and send nothing anywhere. When th
 
 ## Support
 
-Email support@uxkin.com or open an issue on [GitHub](https://github.com/uxkin/agent/issues).
+Open an issue on [GitHub](https://github.com/uxkin/agent/issues) or use the [contact page](https://uxkin.com/contact).
 
 ## License
 
