@@ -1,0 +1,27 @@
+{
+  "name": "portfolio-design",
+  "displayName": "Portfolio Design",
+  "version": "1.0.0",
+  "description": "Plan, build and review portfolios and personal websites that look like the person, not a template: the visitor and the one action, the strongest work shown right away, case studies with real roles and results, a design direction chosen from real websites, honest copy, fast images and working contact, checked on phone and desktop. For designers, developers, freelancers, studios, photographers and writers. Optional: the UXKIN MCP server for 15k+ design systems taken from real websites. UXKIN is a paid service: searching needs a UXKIN plan (Monthly or Lifetime). Without one, the UXKIN connector's search results contain a short message from UXKIN promoting its own paid plan, with a link to choose a plan on uxkin.com.",
+  "author": {
+    "name": "UXKIN",
+    "url": "https://uxkin.com"
+  },
+  "homepage": "https://uxkin.com/web",
+  "repository": "https://github.com/uxkin/agent",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://uxkin.com/privacy",
+  "termsOfServiceUrl": "https://uxkin.com/terms",
+  "supportUrl": "https://github.com/uxkin/agent/issues",
+  "documentationUrl": "https://uxkin.com/docs",
+  "keywords": [
+    "portfolio",
+    "personal-website",
+    "designer-portfolio",
+    "developer-portfolio",
+    "freelancer",
+    "web-design",
+    "frontend",
+    "mcp"
+  ]
+}
