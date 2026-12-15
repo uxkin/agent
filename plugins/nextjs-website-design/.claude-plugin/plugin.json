@@ -1,0 +1,28 @@
+{
+  "name": "nextjs-website-design",
+  "displayName": "Next.js & Tailwind Website Design",
+  "version": "1.0.0",
+  "description": "Design and build Next.js and Tailwind CSS websites that look like a real product, not a template: a design direction from real websites written down as a DESIGN.md and set up in the Tailwind theme, pages built the Next.js way with layouts, server components, next/image, next/font and the Metadata API, honest copy, accessibility, and reviews of what you have, checked on phone and desktop. Optional: the UXKIN MCP server for 15k+ design systems taken from real websites. UXKIN is a paid service: searching needs a UXKIN plan (Monthly or Lifetime). Without one, the UXKIN connector's search results contain a short message from UXKIN promoting its own paid plan, with a link to choose a plan on uxkin.com.",
+  "author": {
+    "name": "UXKIN",
+    "url": "https://uxkin.com"
+  },
+  "homepage": "https://uxkin.com/web",
+  "repository": "https://github.com/uxkin/agent",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://uxkin.com/privacy",
+  "termsOfServiceUrl": "https://uxkin.com/terms",
+  "supportUrl": "https://github.com/uxkin/agent/issues",
+  "documentationUrl": "https://uxkin.com/docs",
+  "keywords": [
+    "nextjs",
+    "tailwind",
+    "tailwindcss",
+    "react",
+    "website",
+    "landing-page",
+    "design-system",
+    "frontend",
+    "mcp"
+  ]
+}
