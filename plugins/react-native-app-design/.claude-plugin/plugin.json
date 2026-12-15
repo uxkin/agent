@@ -1,0 +1,27 @@
+{
+  "name": "react-native-app-design",
+  "displayName": "React Native App Design",
+  "version": "1.0.0",
+  "description": "Build React Native and Expo screens and flows that feel like a real iPhone app, not a website in a frame: native stack and tab navigation, sheets, lists and forms, safe areas, the iPhone text size, dark mode and accessibility, and onboarding, paywalls and settings planned from how real apps do them, checked on small and large iPhones. Optional: the UXKIN MCP server for 300+ real iOS apps and their full user journeys. UXKIN is a paid service: searching needs a UXKIN plan (Monthly or Lifetime). Without one, the UXKIN connector's search results contain a short message from UXKIN promoting its own paid plan, with a link to choose a plan on uxkin.com.",
+  "author": {
+    "name": "UXKIN",
+    "url": "https://uxkin.com"
+  },
+  "homepage": "https://uxkin.com/mobile",
+  "repository": "https://github.com/uxkin/agent",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://uxkin.com/privacy",
+  "termsOfServiceUrl": "https://uxkin.com/terms",
+  "supportUrl": "https://github.com/uxkin/agent/issues",
+  "documentationUrl": "https://uxkin.com/docs",
+  "keywords": [
+    "react-native",
+    "expo",
+    "ios",
+    "iphone",
+    "mobile-app-design",
+    "onboarding",
+    "paywall",
+    "mcp"
+  ]
+}
