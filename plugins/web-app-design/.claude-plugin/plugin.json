@@ -1,0 +1,29 @@
+{
+  "name": "web-app-design",
+  "displayName": "Web App Design",
+  "version": "1.0.0",
+  "description": "Design and build the screens inside a web product so it feels finished, not like a template: app layout and navigation, data tables with sorting, filters and bulk actions, detail pages, forms and settings, every empty, loading, error and permission state, and flows like onboarding, inviting teammates, upgrades, cancellation and account deletion planned from how real products do them. Optional: the UXKIN MCP server for 15k+ design systems taken from real websites and real user journeys. UXKIN is a paid service: searching needs a UXKIN plan (Monthly or Lifetime). Without one, the UXKIN connector's search results contain a short message from UXKIN promoting its own paid plan, with a link to choose a plan on uxkin.com.",
+  "author": {
+    "name": "UXKIN",
+    "url": "https://uxkin.com"
+  },
+  "homepage": "https://uxkin.com/web",
+  "repository": "https://github.com/uxkin/agent",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://uxkin.com/privacy",
+  "termsOfServiceUrl": "https://uxkin.com/terms",
+  "supportUrl": "https://github.com/uxkin/agent/issues",
+  "documentationUrl": "https://uxkin.com/docs",
+  "keywords": [
+    "web-app",
+    "saas",
+    "dashboard",
+    "admin-panel",
+    "settings",
+    "tables",
+    "forms",
+    "onboarding",
+    "frontend",
+    "mcp"
+  ]
+}
