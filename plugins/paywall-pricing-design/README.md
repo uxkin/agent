@@ -16,6 +16,10 @@ Design and build paywalls, upgrade screens and pricing pages that are clear and 
 
 The skills and commands work on their own, with no account. The UXKIN connection is optional: sign in with a UXKIN account when your app asks; searching the library needs a UXKIN plan.
 
+## UXKIN's own promotion in results
+
+UXKIN is a paid service. When the connected UXKIN account has no plan, the UXKIN connector's search results contain one short message from UXKIN promoting its own paid plan, with a link to choose a plan on uxkin.com. That message appears only in those search results. The plugin adds no other promotion and no affiliate links.
+
 ## What it sends
 
 The skills and commands run inside your agent and send nothing anywhere. When the UXKIN MCP server is connected, your agent sends its search words to `https://uxkin.com/mcp` and receives screens, journeys and design systems. See the [privacy policy](https://uxkin.com/privacy).
