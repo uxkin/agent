@@ -1,11 +1,10 @@
 {
   "name": "uxkin",
   "displayName": "UXKIN",
-  "version": "1.3.3",
-  "description": "Real UI, not AI slop. The no-ui-slop skill plus the UXKIN MCP server, so Claude looks at real app screens, user flows and website design systems before it builds a screen. UXKIN is a paid service: searching needs a UXKIN plan (Monthly or Lifetime). Without one, search results contain a short message from UXKIN with a link to choose a plan on uxkin.com.",
+  "version": "1.3.4",
+  "description": "Real UI, not AI slop. The no-ui-slop skill plus the UXKIN MCP server, so Claude looks at real app screens, user flows and website design systems before it builds a screen. UXKIN is a paid service: searching needs a UXKIN plan (Monthly or Lifetime). Without one, the UXKIN connector's search results contain a short message from UXKIN promoting its own paid plan, with a link to choose a plan on uxkin.com.",
   "author": {
     "name": "UXKIN",
-    "email": "support@uxkin.com",
     "url": "https://uxkin.com"
   },
   "homepage": "https://uxkin.com",
