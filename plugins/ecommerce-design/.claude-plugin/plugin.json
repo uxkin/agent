@@ -1,0 +1,28 @@
+{
+  "name": "ecommerce-design",
+  "displayName": "E-commerce Design",
+  "version": "1.0.0",
+  "description": "Design, build and review online stores that look like a real brand and help people buy: store homepage, collections with useful filters, product pages that answer every question before buying, cart and a short, honest checkout with no surprise costs, account, tracking and returns, fast images and accessibility, checked on phone and desktop. For Shopify themes, headless and custom stores. Optional: the UXKIN MCP server for 15k+ design systems taken from real websites and real shopping journeys. UXKIN is a paid service: searching needs a UXKIN plan (Monthly or Lifetime). Without one, the UXKIN connector's search results contain a short message from UXKIN promoting its own paid plan, with a link to choose a plan on uxkin.com.",
+  "author": {
+    "name": "UXKIN",
+    "url": "https://uxkin.com"
+  },
+  "homepage": "https://uxkin.com/web",
+  "repository": "https://github.com/uxkin/agent",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://uxkin.com/privacy",
+  "termsOfServiceUrl": "https://uxkin.com/terms",
+  "supportUrl": "https://github.com/uxkin/agent/issues",
+  "documentationUrl": "https://uxkin.com/docs",
+  "keywords": [
+    "ecommerce",
+    "online-store",
+    "shopify",
+    "product-page",
+    "checkout",
+    "cart",
+    "web-design",
+    "frontend",
+    "mcp"
+  ]
+}
