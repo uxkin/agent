@@ -1,4 +1,4 @@
-# E-commerce Design
+# E-commerce Design by UXKIN
 
 Design, build and review online stores that look like a real brand and help people buy: store homepage, collections, product pages, cart and a short, honest checkout, for Shopify themes, headless and custom stores. By [UXKIN](https://uxkin.com/web).
 
@@ -9,9 +9,9 @@ Design, build and review online stores that look like a real brand and help peop
 | **store-pages** skill | Builds the store homepage, collections with filters, product pages with variants, delivery and returns answers, and the cart, checked on phone and desktop |
 | **store-checkout** skill | Plans and improves cart, checkout, confirmation, account, tracking and returns from how real stores do them |
 | **store-review** skill | Shops an existing store like a customer and lists what to fix, most important first |
-| `/ecommerce-design:page` | Build or redesign a store page |
-| `/ecommerce-design:checkout` | Improve the buying journey |
-| `/ecommerce-design:review` | Review a store |
+| `/ecommerce-design-by-uxkin:page` | Build or redesign a store page |
+| `/ecommerce-design-by-uxkin:checkout` | Improve the buying journey |
+| `/ecommerce-design-by-uxkin:review` | Review a store |
 | UXKIN MCP server (optional) | 15k+ design systems taken from real websites, plus real shopping app screens and journeys |
 
 The skills and commands work on their own, with no account. The UXKIN connection is optional: sign in with a UXKIN account when your app asks; searching the library needs a UXKIN plan.
