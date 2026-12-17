@@ -1,0 +1,28 @@
+{
+  "name": "onboarding-design",
+  "displayName": "Onboarding Design",
+  "version": "1.0.0",
+  "description": "Plan, build and review onboarding and sign-up for apps and websites from how real products do it: the journey from first open to the first real result, value before sign-up walls, permissions asked in context, quick sign-up, honest trial and plan screens, skip, back and saved answers, every state, and no empty first screen, checked on phone and desktop. Optional: the UXKIN MCP server for real iOS user journeys and design systems taken from real websites. UXKIN is a paid service: searching needs a UXKIN plan (Monthly or Lifetime). Without one, the UXKIN connector's search results contain a short message from UXKIN promoting its own paid plan, with a link to choose a plan on uxkin.com.",
+  "author": {
+    "name": "UXKIN",
+    "url": "https://uxkin.com"
+  },
+  "homepage": "https://uxkin.com/mobile",
+  "repository": "https://github.com/uxkin/agent",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://uxkin.com/privacy",
+  "termsOfServiceUrl": "https://uxkin.com/terms",
+  "supportUrl": "https://github.com/uxkin/agent/issues",
+  "documentationUrl": "https://uxkin.com/docs",
+  "keywords": [
+    "onboarding",
+    "sign-up",
+    "user-onboarding",
+    "first-run",
+    "activation",
+    "ux",
+    "mobile-app-design",
+    "web-app",
+    "mcp"
+  ]
+}
