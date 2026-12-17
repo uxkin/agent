@@ -1,7 +1,7 @@
 {
-  "name": "frontend-ui-design",
-  "displayName": "Frontend UI Design",
-  "version": "1.0.0",
+  "name": "frontend-ui-design-by-uxkin",
+  "displayName": "Frontend UI Design by UXKIN",
+  "version": "1.0.1",
   "description": "Build and review frontend UI that looks designed and works for everyone, not default framework output: components with every state, keyboard and screen reader support, page layouts with clear hierarchy and planned responsive behavior, one design system chosen from real products, light and dark mode, and reviews that list what to fix first, in React, Vue, Svelte, Angular or plain HTML and CSS. Optional: the UXKIN MCP server for 15k+ design systems taken from real websites. UXKIN is a paid service: searching needs a UXKIN plan (Monthly or Lifetime). Without one, the UXKIN connector's search results contain a short message from UXKIN promoting its own paid plan, with a link to choose a plan on uxkin.com.",
   "author": {
     "name": "UXKIN",

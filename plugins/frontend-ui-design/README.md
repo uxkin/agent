@@ -1,4 +1,4 @@
-# Frontend UI Design
+# Frontend UI Design by UXKIN
 
 Build and review frontend UI that looks designed and works for everyone: components with every state and keyboard support, layouts with clear hierarchy and planned responsive behavior, and one design system chosen from real products. By [UXKIN](https://uxkin.com/web).
 
@@ -9,9 +9,9 @@ Build and review frontend UI that looks designed and works for everyone: compone
 | **frontend-components** skill | Builds buttons, forms, menus, tabs, modals, toasts, tables and states with every state, keyboard and screen reader support and light and dark mode |
 | **frontend-layouts** skill | Lays out pages and app shells with clear hierarchy, one spacing rhythm and planned behavior from phone to large desktop |
 | **frontend-review** skill | Reviews an existing frontend and lists what to fix, most important first |
-| `/frontend-ui-design:component` | Build or restyle components |
-| `/frontend-ui-design:layout` | Lay out a page |
-| `/frontend-ui-design:review` | Review a frontend |
+| `/frontend-ui-design-by-uxkin:component` | Build or restyle components |
+| `/frontend-ui-design-by-uxkin:layout` | Lay out a page |
+| `/frontend-ui-design-by-uxkin:review` | Review a frontend |
 | UXKIN MCP server (optional) | 15k+ design systems taken from real websites, each with a DESIGN.md |
 
 The skills and commands work on their own, with no account. The UXKIN connection is optional: sign in with a UXKIN account when your app asks; searching the library needs a UXKIN plan.
