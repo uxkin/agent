@@ -1,0 +1,28 @@
+{
+  "name": "flutter-app-design",
+  "displayName": "Flutter App Design",
+  "version": "1.0.0",
+  "description": "Build Flutter screens and flows that feel like a real iPhone app, not a generic cross-platform one: Cupertino navigation and tab bars, sheets, inset grouped lists, adaptive controls, safe areas, the iPhone text size, dark mode and VoiceOver, and onboarding, paywalls and settings planned from how real apps do them, checked on small and large iPhones. Optional: the UXKIN MCP server for 300+ real iOS apps and their full user journeys. UXKIN is a paid service: searching needs a UXKIN plan (Monthly or Lifetime). Without one, the UXKIN connector's search results contain a short message from UXKIN promoting its own paid plan, with a link to choose a plan on uxkin.com.",
+  "author": {
+    "name": "UXKIN",
+    "url": "https://uxkin.com"
+  },
+  "homepage": "https://uxkin.com/mobile",
+  "repository": "https://github.com/uxkin/agent",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://uxkin.com/privacy",
+  "termsOfServiceUrl": "https://uxkin.com/terms",
+  "supportUrl": "https://github.com/uxkin/agent/issues",
+  "documentationUrl": "https://uxkin.com/docs",
+  "keywords": [
+    "flutter",
+    "dart",
+    "ios",
+    "iphone",
+    "cupertino",
+    "mobile-app-design",
+    "onboarding",
+    "paywall",
+    "mcp"
+  ]
+}
