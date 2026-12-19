@@ -1,0 +1,28 @@
+{
+  "name": "ux-design",
+  "displayName": "UX Design",
+  "version": "1.0.0",
+  "description": "Do UX design the way UX designers do, for apps and websites: user research plans, interview and survey questions, personas and journey maps from real answers, competitor research from real products, user flows, information architecture, wireframes and clickable prototypes, UX writing, and usability reviews against proven principles, ordered by severity. Optional: the UXKIN MCP server for 300+ real iOS apps and their full user journeys and 15k+ design systems taken from real websites. UXKIN is a paid service: searching needs a UXKIN plan (Monthly or Lifetime). Without one, the UXKIN connector's search results contain a short message from UXKIN promoting its own paid plan, with a link to choose a plan on uxkin.com.",
+  "author": {
+    "name": "UXKIN",
+    "url": "https://uxkin.com"
+  },
+  "homepage": "https://uxkin.com",
+  "repository": "https://github.com/uxkin/agent",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://uxkin.com/privacy",
+  "termsOfServiceUrl": "https://uxkin.com/terms",
+  "supportUrl": "https://github.com/uxkin/agent/issues",
+  "documentationUrl": "https://uxkin.com/docs",
+  "keywords": [
+    "ux",
+    "ux-design",
+    "user-research",
+    "user-flows",
+    "wireframes",
+    "prototype",
+    "usability",
+    "ux-writing",
+    "mcp"
+  ]
+}
