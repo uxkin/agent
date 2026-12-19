@@ -1,0 +1,28 @@
+{
+  "name": "saas-app-design",
+  "displayName": "SaaS App Design",
+  "version": "1.0.0",
+  "description": "Design SaaS products the way established SaaS teams do: an app shell and navigation that scale, a useful home dashboard, tables people can work in, detail and create flows, and honest account pages for settings, teams and roles, billing and plans, usage and API keys, with every state and accessibility, plus SaaS design reviews ordered by impact. Optional: the UXKIN MCP server for 300+ real iOS apps and their full user journeys and 15k+ design systems taken from real websites. UXKIN is a paid service: searching needs a UXKIN plan (Monthly or Lifetime). Without one, the UXKIN connector's search results contain a short message from UXKIN promoting its own paid plan, with a link to choose a plan on uxkin.com.",
+  "author": {
+    "name": "UXKIN",
+    "url": "https://uxkin.com"
+  },
+  "homepage": "https://uxkin.com",
+  "repository": "https://github.com/uxkin/agent",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://uxkin.com/privacy",
+  "termsOfServiceUrl": "https://uxkin.com/terms",
+  "supportUrl": "https://github.com/uxkin/agent/issues",
+  "documentationUrl": "https://uxkin.com/docs",
+  "keywords": [
+    "saas",
+    "saas-design",
+    "b2b",
+    "web-app",
+    "dashboard",
+    "settings",
+    "billing",
+    "ux",
+    "mcp"
+  ]
+}
