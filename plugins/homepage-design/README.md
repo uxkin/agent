@@ -1,4 +1,4 @@
-# Homepage Design
+# Homepage Design by UXKIN
 
 Plan, build and review website homepages that look crafted, not generated, starting from who visits and the one action that matters. By [UXKIN](https://uxkin.com).
 
@@ -9,9 +9,9 @@ Plan, build and review website homepages that look crafted, not generated, start
 | **homepage-plan** skill | Decides the message, main action, what goes first and the order of sections, with draft headline and buttons |
 | **homepage-build** skill | Builds the homepage with a real design system, real content, responsive and fast |
 | **homepage-review** skill | Reviews a homepage as a first-time visitor and lists fixes by impact |
-| `/homepage-design:plan` | Plan a homepage |
-| `/homepage-design:build` | Build a homepage |
-| `/homepage-design:review` | Review a homepage |
+| `/homepage-design-by-uxkin:plan` | Plan a homepage |
+| `/homepage-design-by-uxkin:build` | Build a homepage |
+| `/homepage-design-by-uxkin:review` | Review a homepage |
 | UXKIN MCP server (optional) | 15k+ design systems taken from real websites |
 
 The skills and commands work on their own, with no account. The UXKIN connection is optional: sign in with a UXKIN account when your app asks; searching the library needs a UXKIN plan.
