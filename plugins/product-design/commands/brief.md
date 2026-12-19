@@ -1,5 +1,5 @@
 ---
-description: Shape a product idea into a short brief: people, problem, core job, what's different, assumptions and the first version
+description: "Shape a product idea into a short brief: people, problem, core job, what's different, assumptions and the first version"
 argument-hint: "[the product or feature idea]"
 ---
 

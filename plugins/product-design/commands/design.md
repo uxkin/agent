@@ -1,5 +1,5 @@
 ---
-description: Design a product or feature end to end: task flows, structure, wireframes, then finished screens
+description: "Design a product or feature end to end: task flows, structure, wireframes, then finished screens"
 argument-hint: "[the product, feature or flow to design]"
 ---
 
