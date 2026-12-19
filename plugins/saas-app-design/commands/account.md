@@ -1,5 +1,5 @@
 ---
-description: Design SaaS account pages: settings, team and roles, billing and plans, usage, API keys
+description: "Design SaaS account pages: settings, team and roles, billing and plans, usage, API keys"
 argument-hint: "[the account pages to design]"
 ---
 

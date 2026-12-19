@@ -1,5 +1,5 @@
 ---
-description: Design or redesign a SaaS app: navigation, dashboard, tables, detail views and every state
+description: "Design or redesign a SaaS app: navigation, dashboard, tables, detail views and every state"
 argument-hint: "[the SaaS product or screens to design]"
 ---
 

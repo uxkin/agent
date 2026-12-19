@@ -1,5 +1,5 @@
 ---
-description: Review a SaaS product's design and list what to fix, ordered by impact
+description: "Review a SaaS product's design and list what to fix, ordered by impact"
 argument-hint: "[the SaaS product or pages to review]"
 ---
 
