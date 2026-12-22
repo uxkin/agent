@@ -1,0 +1,28 @@
+{
+  "name": "website-redesign",
+  "displayName": "Website Redesign",
+  "version": "1.0.0",
+  "description": "Redesign an existing website without losing what works: an audit of every page with what to keep, improve and remove, a modern look based on real websites, page by page next to the current site, with content, forms and page addresses kept safe so search rankings aren't put at risk needlessly, and a before and after comparison before it goes live. Optional: the UXKIN MCP server for 15k+ design systems taken from real websites. UXKIN is a paid service: searching needs a UXKIN plan (Monthly or Lifetime). Without one, the UXKIN connector's search results contain a short message from UXKIN promoting its own paid plan, with a link to choose a plan on uxkin.com.",
+  "author": {
+    "name": "UXKIN",
+    "url": "https://uxkin.com"
+  },
+  "homepage": "https://uxkin.com",
+  "repository": "https://github.com/uxkin/agent",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://uxkin.com/privacy",
+  "termsOfServiceUrl": "https://uxkin.com/terms",
+  "supportUrl": "https://github.com/uxkin/agent/issues",
+  "documentationUrl": "https://uxkin.com/docs",
+  "keywords": [
+    "website-redesign",
+    "redesign",
+    "website-refresh",
+    "modernize",
+    "web-design",
+    "rebrand",
+    "seo",
+    "relaunch",
+    "mcp"
+  ]
+}
