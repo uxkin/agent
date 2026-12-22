@@ -1,0 +1,28 @@
+{
+  "name": "website-builder",
+  "displayName": "Website Builder",
+  "version": "1.0.0",
+  "description": "Build a complete website from an idea, step by step: a short plan with only the pages it needs, one design with its own character for the whole site, every page with real content, working forms and links, responsive, fast and ready for search engines, and a launch check that says honestly whether it's ready. It writes the website's files in your project; it doesn't host or publish them. Optional: the UXKIN MCP server for 15k+ design systems taken from real websites. UXKIN is a paid service: searching needs a UXKIN plan (Monthly or Lifetime). Without one, the UXKIN connector's search results contain a short message from UXKIN promoting its own paid plan, with a link to choose a plan on uxkin.com.",
+  "author": {
+    "name": "UXKIN",
+    "url": "https://uxkin.com"
+  },
+  "homepage": "https://uxkin.com",
+  "repository": "https://github.com/uxkin/agent",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://uxkin.com/privacy",
+  "termsOfServiceUrl": "https://uxkin.com/terms",
+  "supportUrl": "https://github.com/uxkin/agent/issues",
+  "documentationUrl": "https://uxkin.com/docs",
+  "keywords": [
+    "website-builder",
+    "website",
+    "build-website",
+    "create-website",
+    "small-business",
+    "web-design",
+    "html",
+    "seo",
+    "mcp"
+  ]
+}
