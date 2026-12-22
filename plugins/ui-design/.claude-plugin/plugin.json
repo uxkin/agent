@@ -1,0 +1,28 @@
+{
+  "name": "ui-design",
+  "displayName": "UI Design",
+  "version": "1.0.0",
+  "description": "Design user interfaces for apps and websites that look crafted, not generated: screens and components with one clear main action, strong hierarchy, real content and every state, a visual style chosen from real directions and written down, and critiques that explain what looks off and exactly what to change. Optional: the UXKIN MCP server for 300+ real iOS apps and their full user journeys and 15k+ design systems taken from real websites. UXKIN is a paid service: searching needs a UXKIN plan (Monthly or Lifetime). Without one, the UXKIN connector's search results contain a short message from UXKIN promoting its own paid plan, with a link to choose a plan on uxkin.com.",
+  "author": {
+    "name": "UXKIN",
+    "url": "https://uxkin.com"
+  },
+  "homepage": "https://uxkin.com",
+  "repository": "https://github.com/uxkin/agent",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://uxkin.com/privacy",
+  "termsOfServiceUrl": "https://uxkin.com/terms",
+  "supportUrl": "https://github.com/uxkin/agent/issues",
+  "documentationUrl": "https://uxkin.com/docs",
+  "keywords": [
+    "ui",
+    "ui-design",
+    "user-interface",
+    "interface-design",
+    "app-design",
+    "web-design",
+    "components",
+    "visual-design",
+    "mcp"
+  ]
+}
